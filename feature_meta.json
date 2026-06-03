@@ -1,0 +1,48 @@
+{
+  "feature_cols": [
+    "HOUR_CD",
+    "HOUR_SIN",
+    "HOUR_COS",
+    "WEEKDAY",
+    "DOW_SIN",
+    "DOW_COS",
+    "IS_WEEKEND",
+    "IS_RUSH",
+    "MONTH",
+    "QUARTER",
+    "LINE_CD",
+    "STATION_TYPE_CD",
+    "STA_MEAN_RIDE",
+    "RIDE_RATIO",
+    "RIDE_PASGR_NUM",
+    "ALIGHT_PASGR_NUM"
+  ],
+  "target_col": "CONGESTION_CD",
+  "target_score": "CONGESTION_SCORE",
+  "car_cols": [
+    "CAR_01_SCORE",
+    "CAR_02_SCORE",
+    "CAR_03_SCORE",
+    "CAR_04_SCORE",
+    "CAR_05_SCORE",
+    "CAR_06_SCORE",
+    "CAR_07_SCORE",
+    "CAR_08_SCORE",
+    "CAR_09_SCORE",
+    "CAR_10_SCORE"
+  ],
+  "label_map": {
+    "0": "여유",
+    "1": "보통",
+    "2": "혼잡",
+    "3": "매우혼잡"
+  },
+  "congestion_bins": [
+    0,
+    30,
+    55,
+    75,
+    100
+  ],
+  "n_records": 455359
+}
