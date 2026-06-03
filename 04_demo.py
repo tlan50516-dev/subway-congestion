@@ -79,8 +79,8 @@ st.markdown("""
 # ─────────────────────────────────────────
 # 데이터 & 모델 로드
 # ─────────────────────────────────────────
-MODEL_DIR = "models"
-PROC_DIR  = "data/processed"
+MODEL_DIR = "."
+PROC_DIR  = "."
 
 @st.cache_resource
 def load_models():
